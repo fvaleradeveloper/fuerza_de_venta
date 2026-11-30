@@ -3,23 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Automatización y Soluciones Empresariales | Francisco Valera</title>
-    <meta name="description" content="Transformamos procesos que consumen tiempo y dinero en operaciones eficientes. Automatización, IA, prospección y control de ventas.">
+    
+    <!-- SEO TÉCNICO -->
+    <title>Automatización y Soluciones Empresariales B2B | Captación, Retención y Control de Ventas</title>
+    <meta name="description" content="Consultoría en automatización empresarial e inteligencia comercial. Optimizamos captación de clientes, retención, rutas, procesos de venta y reducimos la rotación de vendedores. Soluciones para gerencia, supervisión, venta y clientes.">
+    <meta name="keywords" content="automatización empresarial, soluciones B2B, captación de clientes, retención de clientes, control de fuerza de ventas, racionalización de rutas, procesos de venta, reducir rotación vendedores, inteligencia comercial, KPIs comerciales">
+    <meta name="author" content="Francisco Valera">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Automatización e Inteligencia Comercial | Francisco Valera">
+    <meta property="og:description" content="Transformamos procesos que consumen tiempo y dinero en operaciones eficientes. Metodología de 4 dimensiones: Gerencia, Supervisión, Venta y Clientes.">
+    <meta property="og:type" content="website">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     
-    <!-- Iconos FontAwesome (para detalles visuales) -->
+    <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
+    <!-- SCHEMA MARKUP -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Francisco Valera - Soluciones Empresariales",
+      "description": "Consultoría en automatización de procesos, inteligencia comercial, captación y retención de clientes, control de fuerza de ventas y optimización de rutas comerciales.",
+      "provider": { "@type": "Person", "name": "Francisco Valera" },
+      "email": "fvalera.developer@gmail.com",
+      "areaServed": "LATAM",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Soluciones de Automatización y Ventas",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Prospección y Captación de Clientes" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Atención Comercial y Seguimiento" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Control de Fuerza de Ventas y Rutas" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reportes Gerenciales e IA" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automatización Administrativa" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Recuperación y Retención de Clientes" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataforma de Inteligencia Comercial 4 Dimensiones" } }
+        ]
+      }
+    }
+    </script>
+
     <style>
-        /* Variables de Diseño - Paleta Profesional */
         :root {
-            --primary-bg: #0F2A4A;       /* Azul Cobalto Profundo */
-            --secondary-bg: #1A3B5C;     /* Azul más claro para contraste */
-            --accent-gold: #D4AF37;      /* Dorado/Arena - Alta calidad */
+            --primary-bg: #0F2A4A;
+            --secondary-bg: #1A3B5C;
+            --accent-gold: #D4AF37;
             --accent-gold-hover: #b8952a;
             --text-light: #F8F9FA;
             --text-dark: #2C3E50;
@@ -32,11 +67,7 @@
             --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
             font-family: 'Inter', sans-serif;
@@ -47,18 +78,15 @@
         }
 
         h1, h2, h3, h4 {
-            font-family: 'Playfair Display', serif; /* Toque elegante y profesional */
+            font-family: 'Playfair Display', serif;
             color: var(--primary-bg);
             margin-bottom: 1rem;
             font-weight: 700;
         }
 
-        p {
-            font-weight: 400;
-            color: var(--text-dark);
-        }
+        p { font-weight: 400; color: var(--text-dark); }
 
-        /* Header & Hero */
+        /* HERO */
         .hero {
             position: relative;
             background-color: var(--primary-bg);
@@ -68,7 +96,6 @@
             overflow: hidden;
         }
 
-        /* Fondo con imagen sutil */
         .hero::before {
             content: '';
             position: absolute;
@@ -80,12 +107,7 @@
             z-index: 0;
         }
 
-        .hero-content {
-            position: relative;
-            z-index: 1;
-            max-width: 900px;
-            margin: 0 auto;
-        }
+        .hero-content { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; }
 
         .hero-badge {
             display: inline-block;
@@ -101,477 +123,338 @@
             border: 1px solid rgba(212, 175, 55, 0.3);
         }
 
-        .hero h1 {
-            color: var(--white);
-            font-size: 3.2rem;
-            line-height: 1.2;
-            margin-bottom: 1.5rem;
-        }
-
-        .hero h1 span {
-            color: var(--accent-gold);
-        }
-
-        .hero p {
-            font-size: 1.2rem;
-            color: #d1d9e2;
-            max-width: 700px;
-            margin: 0 auto 3rem auto;
-            font-weight: 300;
-        }
+        .hero h1 { color: var(--white); font-size: 3.2rem; line-height: 1.2; margin-bottom: 1.5rem; }
+        .hero h1 span { color: var(--accent-gold); }
+        .hero p { font-size: 1.2rem; color: #d1d9e2; max-width: 700px; margin: 0 auto 3rem auto; font-weight: 300; }
 
         /* Botones */
         .btn {
-            display: inline-block;
-            padding: 1rem 2.5rem;
-            font-size: 1rem;
-            font-weight: 600;
-            text-decoration: none;
-            border-radius: 4px;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            border: none;
-            font-family: 'Inter', sans-serif;
+            display: inline-block; padding: 1rem 2.5rem;
+            font-size: 1rem; font-weight: 600;
+            text-decoration: none; border-radius: 4px;
+            transition: all 0.3s ease; cursor: pointer;
+            border: none; font-family: 'Inter', sans-serif;
             letter-spacing: 0.5px;
         }
+        .btn-primary { background-color: var(--accent-gold); color: var(--primary-bg); box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3); }
+        .btn-primary:hover { background-color: var(--accent-gold-hover); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4); }
+        .btn-secondary { background-color: transparent; color: var(--white); border: 1px solid var(--white); margin-left: 1rem; }
+        .btn-secondary:hover { background-color: var(--white); color: var(--primary-bg); }
 
-        .btn-primary {
-            background-color: var(--accent-gold);
-            color: var(--primary-bg);
-            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
-        }
+        /* Secciones generales */
+        .container { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem; }
+        .section-header { text-align: center; margin-bottom: 4rem; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .section-header p { color: var(--text-muted); max-width: 750px; margin: 0 auto; font-size: 1.1rem; }
+        .section-header .divider { width: 60px; height: 3px; background-color: var(--accent-gold); margin: 1.5rem auto 0 auto; }
 
-        .btn-primary:hover {
-            background-color: var(--accent-gold-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
-        }
-
-        .btn-secondary {
-            background-color: transparent;
-            color: var(--white);
-            border: 1px solid var(--white);
-            margin-left: 1rem;
-        }
-
-        .btn-secondary:hover {
-            background-color: var(--white);
-            color: var(--primary-bg);
-        }
-
-        /* Secciones */
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 5rem 2rem;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 4rem;
-        }
-
-        .section-header h2 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            max-width: 700px;
-            margin: 0 auto;
-            font-size: 1.1rem;
-        }
-
-        .section-header .divider {
-            width: 60px;
-            height: 3px;
-            background-color: var(--accent-gold);
-            margin: 1.5rem auto 0 auto;
-        }
-
-        /* Grid de Soluciones */
-        .grid-solutions {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-            gap: 2.5rem;
-        }
-
+        /* SOLUCIONES GRID */
+        .grid-solutions { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2.5rem; }
         .card {
-            background: var(--white);
-            border-radius: 8px;
-            padding: 2.5rem;
-            box-shadow: var(--shadow-sm);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid #e9ecef;
-            display: flex;
-            flex-direction: column;
+            background: var(--white); border-radius: 8px; padding: 2.5rem;
+            box-shadow: var(--shadow-sm); transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e9ecef; display: flex; flex-direction: column;
         }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-md);
-            border-color: var(--accent-gold);
-        }
-
-        .card-header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 1.5rem;
-            gap: 1rem;
-        }
-
+        .card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--accent-gold); }
+        .card-header { display: flex; align-items: center; margin-bottom: 1.5rem; gap: 1rem; }
         .card-icon {
-            font-size: 1.8rem;
-            color: var(--accent-gold);
-            background: var(--primary-bg);
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
+            font-size: 1.8rem; color: var(--accent-gold); background: var(--primary-bg);
+            width: 50px; height: 50px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; flex-shrink: 0;
         }
-
-        .card h3 {
-            font-size: 1.3rem;
-            margin-bottom: 0;
-            line-height: 1.3;
-        }
-
+        .card h3 { font-size: 1.3rem; margin-bottom: 0; line-height: 1.3; }
         .card .problem {
-            font-size: 0.95rem;
-            color: var(--text-dark);
-            font-weight: 600;
-            margin-bottom: 1rem;
-            padding-left: 1rem;
-            border-left: 3px solid #e74c3c;
+            font-size: 0.95rem; color: var(--text-dark); font-weight: 600;
+            margin-bottom: 1rem; padding-left: 1rem; border-left: 3px solid #e74c3c;
         }
-
-        .card .solution-list {
-            list-style: none;
-            margin-bottom: 1.5rem;
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            flex-grow: 1;
-        }
-
-        .card .solution-list li {
-            margin-bottom: 0.5rem;
-            position: relative;
-            padding-left: 1.5rem;
-        }
-
-        .card .solution-list li::before {
-            content: '→';
-            position: absolute;
-            left: 0;
-            color: var(--accent-gold);
-            font-weight: bold;
-        }
-
+        .card .solution-list { list-style: none; margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--text-muted); flex-grow: 1; }
+        .card .solution-list li { margin-bottom: 0.5rem; position: relative; padding-left: 1.5rem; }
+        .card .solution-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent-gold); font-weight: bold; }
         .card .result {
-            font-size: 0.9rem;
-            background: #f0f7ff;
-            color: var(--primary-bg);
-            padding: 0.8rem;
-            border-radius: 4px;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            border-left: 4px solid var(--accent-gold);
+            font-size: 0.9rem; background: #f0f7ff; color: var(--primary-bg);
+            padding: 0.8rem; border-radius: 4px; font-weight: 600;
+            margin-bottom: 1rem; border-left: 4px solid var(--accent-gold);
         }
+        .card .ideal-for { font-size: 0.8rem; color: var(--text-muted); font-style: italic; border-top: 1px solid #eee; padding-top: 1rem; }
 
-        .card .ideal-for {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            font-style: italic;
-            border-top: 1px solid #eee;
-            padding-top: 1rem;
-        }
-
-        /* Cómo Trabajamos (Timeline) */
-        .steps-container {
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 2rem;
-            margin-top: 2rem;
-            position: relative;
-        }
-
-        /* Línea conectora en desktop */
-        @media (min-width: 768px) {
-            .steps-container::before {
-                content: '';
-                position: absolute;
-                top: 25px;
-                left: 10%;
-                width: 80%;
-                height: 2px;
-                background: #e0e0e0;
-                z-index: 0;
-            }
-        }
-
-        .step {
-            flex: 1;
-            min-width: 180px;
-            text-align: center;
-            position: relative;
-            z-index: 1;
-        }
-
-        .step-number {
-            width: 50px;
-            height: 50px;
-            background: var(--white);
-            color: var(--primary-bg);
-            border: 2px solid var(--accent-gold);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 1.2rem;
-            margin: 0 auto 1rem auto;
-            box-shadow: var(--shadow-sm);
-            transition: all 0.3s ease;
-        }
-
-        .step:hover .step-number {
-            background: var(--accent-gold);
+        /* SECCIÓN METODOLOGÍA 4 DIMENSIONES */
+        .methodology-section {
+            background: linear-gradient(180deg, #0F2A4A 0%, #1A3B5C 100%);
             color: var(--white);
-            transform: scale(1.1);
+            padding: 6rem 2rem;
+            position: relative;
         }
 
-        .step h4 {
-            font-size: 1.1rem;
-            margin-bottom: 0.5rem;
-        }
+        .methodology-section .section-header h2 { color: var(--white); }
+        .methodology-section .section-header p { color: #b0c4de; }
+        .methodology-section .section-header .divider { background-color: var(--accent-gold); }
 
-        .step p {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        /* Sección Por qué elegirnos */
-        .why-us {
-            background-color: var(--white);
-            padding: 5rem 2rem;
-        }
-
-        .why-us-grid {
+        .dimensions-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 2rem;
             max-width: 1200px;
-            margin: 0 auto;
+            margin: 0 auto 5rem auto;
         }
 
-        .why-us-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-        }
-
-        .why-us-item i {
-            color: var(--accent-gold);
-            font-size: 1.5rem;
-            margin-top: 0.2rem;
-        }
-
-        .why-us-item p {
-            font-size: 0.95rem;
-            color: var(--text-dark);
-        }
-
-        /* Sección de Servicios Complementarios */
-        .services-extra {
-            background-color: var(--primary-bg);
-            color: var(--white);
-            padding: 5rem 2rem;
-        }
-
-        .services-extra .section-header h2 {
-            color: var(--white);
-        }
-        
-        .services-extra .section-header p {
-            color: #b0c4de;
-        }
-
-        .services-tags {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 1rem;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .service-tag {
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
-            padding: 0.8rem 1.5rem;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            transition: all 0.3s ease;
-            cursor: default;
-        }
-
-        .service-tag:hover {
-            background: var(--accent-gold);
-            color: var(--primary-bg);
-            border-color: var(--accent-gold);
-            transform: translateY(-2px);
-        }
-
-        /* Formulario de Captación (Lead Magnet) */
-        .lead-section {
-            background: linear-gradient(135deg, #0F2A4A 0%, #1A3B5C 100%);
-            color: var(--text-light);
+        .dimension-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 12px;
-            padding: 4rem 3rem;
-            text-align: center;
-            margin-top: 4rem;
-            box-shadow: var(--shadow-lg);
+            padding: 2.5rem 2rem;
+            transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
         }
 
-        .lead-section::after {
+        .dimension-card::before {
             content: '';
             position: absolute;
-            top: -50px; right: -50px;
-            width: 200px; height: 200px;
+            top: 0; left: 0;
+            width: 4px; height: 100%;
             background: var(--accent-gold);
-            opacity: 0.1;
-            border-radius: 50%;
+            transition: width 0.3s ease;
         }
 
-        .lead-section h2 {
-            color: var(--white);
-            font-size: 2.2rem;
-        }
-
-        .lead-section p {
-            color: #d1d9e2;
-            margin-bottom: 2rem;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .lead-form {
-            display: flex;
-            flex-direction: column;
-            max-width: 500px;
-            margin: 0 auto;
-            gap: 1rem;
-            position: relative;
-            z-index: 1;
-        }
-
-        .lead-form input {
-            padding: 1.2rem;
-            border-radius: 4px;
-            border: 1px solid rgba(255,255,255,0.2);
-            background: rgba(255,255,255,0.1);
-            color: var(--white);
-            font-family: 'Inter', sans-serif;
-            font-size: 1rem;
-            transition: border 0.3s;
-        }
-
-        .lead-form input::placeholder {
-            color: rgba(255,255,255,0.6);
-        }
-
-        .lead-form input:focus {
-            outline: none;
+        .dimension-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
             border-color: var(--accent-gold);
-            background: rgba(255,255,255,0.15);
         }
+        .dimension-card:hover::before { width: 100%; opacity: 0.05; }
 
-        .lead-form button {
-            padding: 1.2rem;
-            border-radius: 4px;
-            border: none;
-            background-color: var(--accent-gold);
+        .dimension-icon {
+            width: 60px; height: 60px;
+            background: var(--accent-gold);
             color: var(--primary-bg);
-            font-size: 1.1rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: background 0.3s;
-            font-family: 'Inter', sans-serif;
-            margin-top: 0.5rem;
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
         }
 
-        .lead-form button:hover {
-            background-color: var(--accent-gold-hover);
-        }
-
-        /* Footer */
-        .footer {
-            background-color: #081C30;
-            color: #a0b0c0;
-            text-align: center;
-            padding: 4rem 2rem 2rem 2rem;
-        }
-
-        .footer h2 {
+        .dimension-card h3 {
             color: var(--white);
-            font-size: 1.8rem;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
         }
 
-        .footer p {
-            color: #a0b0c0;
+        .dimension-card .dimension-role {
+            font-size: 0.8rem;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
             margin-bottom: 1rem;
         }
 
-        .footer a {
+        .dimension-card .objective {
+            font-size: 0.9rem;
+            color: #d1d9e2;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .dimension-card h4 {
             color: var(--accent-gold);
-            text-decoration: none;
-            font-weight: 600;
-            transition: color 0.3s;
-        }
-
-        .footer a:hover {
-            color: var(--white);
-        }
-
-        .footer-bottom {
-            margin-top: 3rem;
-            padding-top: 2rem;
-            border-top: 1px solid rgba(255,255,255,0.1);
             font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.8rem;
+            margin-top: 1.5rem;
+            font-family: 'Inter', sans-serif;
         }
 
-        /* Botón Flotante WhatsApp */
-        .whatsapp-float {
-            position: fixed;
-            width: 60px;
-            height: 60px;
-            bottom: 30px;
-            right: 30px;
-            background-color: var(--whatsapp-green);
-            color: #FFF;
-            border-radius: 50%;
+        .dimension-card ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        .dimension-card ul li {
+            font-size: 0.85rem;
+            color: #b0c4de;
+            margin-bottom: 0.4rem;
+            padding-left: 1.2rem;
+            position: relative;
+        }
+
+        .dimension-card ul li::before {
+            content: '•';
+            position: absolute; left: 0;
+            color: var(--accent-gold);
+            font-weight: bold;
+        }
+
+        .dimension-kpis {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px dashed rgba(255, 255, 255, 0.15);
+        }
+
+        .dimension-kpis p {
+            font-size: 0.8rem;
+            color: #d1d9e2;
+            line-height: 1.6;
+        }
+
+        .dimension-kpis strong {
+            color: var(--accent-gold);
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* TABLA HOLÍSTICA */
+        .holistic-table-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 2.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .holistic-table-wrapper h3 {
+            color: var(--white);
             text-align: center;
-            font-size: 30px;
-            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
-            z-index: 1000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-decoration: none;
-            transition: transform 0.3s;
+            margin-bottom: 2rem;
+            font-size: 1.8rem;
         }
 
-        .whatsapp-float:hover {
-            transform: scale(1.1);
+        .holistic-table {
+            width: 100%;
+            border-collapse: collapse;
         }
+
+        .holistic-table th {
+            text-align: left;
+            padding: 1rem;
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--accent-gold);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid var(--accent-gold);
+        }
+
+        .holistic-table td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.9rem;
+            color: #b0c4de;
+            vertical-align: top;
+        }
+
+        .holistic-table tr td:first-child {
+            font-weight: 600;
+            color: var(--white);
+            width: 20%;
+        }
+
+        .holistic-table tr td:nth-child(2) {
+            color: #e74c3c;
+            opacity: 0.8;
+        }
+
+        .holistic-table tr td:nth-child(3) {
+            color: #2ecc71;
+        }
+
+        .holistic-table i.fa-arrow-right {
+            color: var(--accent-gold);
+            margin: 0 0.5rem;
+            font-size: 0.8rem;
+        }
+
+        /* CÓMO TRABAJAMOS */
+        .steps-container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem; margin-top: 2rem; position: relative; }
+        @media (min-width: 768px) {
+            .steps-container::before {
+                content: ''; position: absolute;
+                top: 25px; left: 10%;
+                width: 80%; height: 2px;
+                background: #e0e0e0; z-index: 0;
+            }
+        }
+        .step { flex: 1; min-width: 180px; text-align: center; position: relative; z-index: 1; }
+        .step-number {
+            width: 50px; height: 50px; background: var(--white); color: var(--primary-bg);
+            border: 2px solid var(--accent-gold); border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 700; font-size: 1.2rem; margin: 0 auto 1rem auto;
+            box-shadow: var(--shadow-sm); transition: all 0.3s ease;
+        }
+        .step:hover .step-number { background: var(--accent-gold); color: var(--white); transform: scale(1.1); }
+        .step h4 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+        .step p { font-size: 0.85rem; color: var(--text-muted); }
+
+        /* POR QUÉ ELEGIRNOS */
+        .why-us { background-color: var(--white); padding: 5rem 2rem; }
+        .why-us-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+        .why-us-item { display: flex; align-items: flex-start; gap: 1rem; }
+        .why-us-item i { color: var(--accent-gold); font-size: 1.5rem; margin-top: 0.2rem; }
+        .why-us-item p { font-size: 0.95rem; color: var(--text-dark); }
+
+        /* SERVICIOS EXTRA */
+        .services-extra { background-color: var(--white); padding: 5rem 2rem; border-top: 1px solid #e9ecef; }
+        .services-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; max-width: 900px; margin: 0 auto; }
+        .service-tag {
+            background: var(--bg-light); border: 1px solid #e0e6ed;
+            padding: 0.8rem 1.5rem; border-radius: 50px; font-size: 0.9rem;
+            transition: all 0.3s ease; cursor: default; color: var(--text-dark);
+        }
+        .service-tag:hover { background: var(--primary-bg); color: var(--white); border-color: var(--primary-bg); transform: translateY(-2px); }
+
+        /* LEAD MAGNET */
+        .lead-section {
+            background: linear-gradient(135deg, #0F2A4A 0%, #1A3B5C 100%);
+            color: var(--text-light); border-radius: 12px; padding: 4rem 3rem;
+            text-align: center; margin-top: 4rem; box-shadow: var(--shadow-lg);
+            position: relative; overflow: hidden;
+        }
+        .lead-section::after {
+            content: ''; position: absolute; top: -50px; right: -50px;
+            width: 200px; height: 200px; background: var(--accent-gold);
+            opacity: 0.1; border-radius: 50%;
+        }
+        .lead-section h2 { color: var(--white); font-size: 2.2rem; }
+        .lead-section p { color: #d1d9e2; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .lead-form { display: flex; flex-direction: column; max-width: 500px; margin: 0 auto; gap: 1rem; position: relative; z-index: 1; }
+        .lead-form input {
+            padding: 1.2rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.1); color: var(--white);
+            font-family: 'Inter', sans-serif; font-size: 1rem; transition: border 0.3s;
+        }
+        .lead-form input::placeholder { color: rgba(255,255,255,0.6); }
+        .lead-form input:focus { outline: none; border-color: var(--accent-gold); background: rgba(255,255,255,0.15); }
+        .lead-form button {
+            padding: 1.2rem; border-radius: 4px; border: none;
+            background-color: var(--accent-gold); color: var(--primary-bg);
+            font-size: 1.1rem; font-weight: 700; cursor: pointer;
+            transition: background 0.3s; font-family: 'Inter', sans-serif; margin-top: 0.5rem;
+        }
+        .lead-form button:hover { background-color: var(--accent-gold-hover); }
+
+        /* FOOTER */
+        .footer { background-color: #081C30; color: #a0b0c0; text-align: center; padding: 4rem 2rem 2rem 2rem; }
+        .footer h2 { color: var(--white); font-size: 1.8rem; }
+        .footer p { color: #a0b0c0; margin-bottom: 1rem; }
+        .footer a { color: var(--accent-gold); text-decoration: none; font-weight: 600; transition: color 0.3s; }
+        .footer a:hover { color: var(--white); }
+        .footer-bottom { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem; }
+
+        /* WhatsApp */
+        .whatsapp-float {
+            position: fixed; width: 60px; height: 60px; bottom: 30px; right: 30px;
+            background-color: var(--whatsapp-green); color: #FFF; border-radius: 50%;
+            text-align: center; font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 1000; display: flex; align-items: center; justify-content: center;
+            text-decoration: none; transition: transform 0.3s;
+        }
+        .whatsapp-float:hover { transform: scale(1.1); }
 
         /* Responsive */
         @media (max-width: 768px) {
@@ -581,39 +464,42 @@
             .steps-container { flex-direction: column; align-items: center; }
             .lead-section { padding: 3rem 1.5rem; }
             .lead-section h2 { font-size: 1.8rem; }
+            .holistic-table th, .holistic-table td { padding: 0.6rem; font-size: 0.8rem; }
+            .holistic-table-wrapper { padding: 1.5rem; }
+            .holistic-table tr td:first-child { width: 30%; }
+            .dimension-card { padding: 2rem 1.5rem; }
         }
     </style>
 </head>
 <body>
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
     <header class="hero">
         <div class="hero-content">
-            <div class="hero-badge">Automatización · Inteligencia Artificial · Productividad</div>
+            <div class="hero-badge">Automatización · Inteligencia Comercial · Productividad</div>
             <h1>Transformamos procesos que consumen tiempo y dinero en <span>operaciones eficientes</span>.</h1>
-            <p>Ayudamos a las empresas a conseguir más clientes, recuperar oportunidades de venta, reducir tareas administrativas y tomar mejores decisiones utilizando las herramientas que ya tienen.</p>
+            <p>Ayudamos a las empresas a conseguir más clientes, recuperar oportunidades de venta, reducir tareas administrativas y tomar mejores decisiones con una metodología probada en 4 dimensiones.</p>
             <div>
-                <a href="#soluciones" class="btn btn-primary" onclick="trackClick('Hero - Ver Soluciones')">Ver Soluciones</a>
+                <a href="#metodologia" class="btn btn-primary" onclick="trackClick('Hero - Ver Metodología')">Conocer la Metodología</a>
                 <a href="#diagnostico" class="btn btn-secondary" onclick="trackClick('Hero - Solicitar Diagnóstico')">Solicitar Diagnóstico</a>
             </div>
         </div>
     </header>
 
-    <!-- SOLUCIONES SECTION -->
+    <!-- SOLUCIONES -->
     <section id="soluciones" class="container">
         <div class="section-header">
-            <h2>Nuestro Catálogo de Soluciones</h2>
+            <h2>Soluciones de Automatización y Ventas B2B</h2>
             <p>Diseñamos soluciones adaptadas a sus procesos, evitando desarrollos innecesarios y aprovechando los sistemas que su empresa ya utiliza.</p>
             <div class="divider"></div>
         </div>
 
         <div class="grid-solutions">
-            
-            <!-- Solución 1 -->
+            <!-- 1 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
-                    <h3>Prospección y captación de clientes</h3>
+                    <h3>Prospección y Captación de Clientes</h3>
                 </div>
                 <p class="problem">El problema: Sus vendedores pierden horas buscando clientes, revisando directorios y tratando de encontrar teléfonos de negocios. Mientras tanto, otros clientes potenciales quedan sin contactar.</p>
                 <ul class="solution-list">
@@ -626,11 +512,11 @@
                 <p class="ideal-for">Ideal para: distribuidoras, mayoristas, proveedores, fabricantes y empresas B2B.</p>
             </div>
 
-            <!-- Solución 2 -->
+            <!-- 2 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-brands fa-whatsapp"></i></div>
-                    <h3>Atención comercial y seguimiento</h3>
+                    <h3>Atención Comercial y Seguimiento</h3>
                 </div>
                 <p class="problem">El problema: Los mensajes se acumulan, los vendedores olvidan responder, las cotizaciones quedan pendientes y los clientes terminan comprando a la competencia.</p>
                 <ul class="solution-list">
@@ -644,11 +530,11 @@
                 <p class="ideal-for">Ideal para: comercios, distribuidores, inmobiliarias, talleres y empresas de servicios.</p>
             </div>
 
-            <!-- Solución 3 -->
+            <!-- 3 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
-                    <h3>Control de Fuerza de Ventas</h3>
+                    <h3>Control de Fuerza de Ventas y Rutas</h3>
                 </div>
                 <p class="problem">El problema: La gerencia no tiene información oportuna sobre visitas, clientes atendidos, pedidos, rutas y productividad. Muchas decisiones se toman basándose en comentarios y no en datos.</p>
                 <ul class="solution-list">
@@ -661,7 +547,7 @@
                 <p class="ideal-for">Ideal para: distribuidoras con vendedores de campo, preventistas y supervisores.</p>
             </div>
 
-            <!-- Solución 4 -->
+            <!-- 4 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-solid fa-chart-pie"></i></div>
@@ -678,7 +564,7 @@
                 <p class="ideal-for">Ideal para: gerencias, administradores, empresas comerciales y distribuidoras.</p>
             </div>
 
-            <!-- Solución 5 -->
+            <!-- 5 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-solid fa-file-invoice"></i></div>
@@ -695,11 +581,11 @@
                 <p class="ideal-for">Ideal para: administración, contabilidad, logística y operaciones.</p>
             </div>
 
-            <!-- Solución 6 -->
+            <!-- 6 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
-                    <h3>Recuperación y Fidelización</h3>
+                    <h3>Recuperación y Retención de Clientes</h3>
                 </div>
                 <p class="problem">El problema: Las empresas concentran sus esfuerzos en conseguir clientes nuevos, mientras olvidan a quienes ya compraron. No detectan oportunamente clientes que dejaron de comprar.</p>
                 <ul class="solution-list">
@@ -712,7 +598,7 @@
                 <p class="ideal-for">Ideal para: distribuidores, comercios, mayoristas y negocios con clientes recurrentes.</p>
             </div>
 
-            <!-- Solución 7 -->
+            <!-- 7 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
@@ -729,7 +615,7 @@
                 <p class="ideal-for">Ideal para: distribuidoras, mayoristas, empresas de abastecimiento y comercios.</p>
             </div>
 
-            <!-- Solución 8 -->
+            <!-- 8 -->
             <div class="card">
                 <div class="card-header">
                     <div class="card-icon"><i class="fa-solid fa-list-check"></i></div>
@@ -745,12 +631,145 @@
                 <div class="result">✓ Resultado: Mayor cumplimiento, menos olvidos y mejor coordinación entre áreas.</div>
                 <p class="ideal-for">Ideal para: empresas con equipos administrativos, comerciales y operativos.</p>
             </div>
+        </div>
+    </section>
 
+    <!-- METODOLOGÍA: INTELIGENCIA COMERCIAL 4 DIMENSIONES -->
+    <section id="metodologia" class="methodology-section">
+        <div class="section-header">
+            <h2>Metodología: Inteligencia Comercial en 4 Dimensiones</h2>
+            <p>No implementamos herramientas aisladas. Transformamos la gestión comercial de un modelo reactivo y fragmentado a uno proactivo, medible y alineado. Trabajamos sobre 4 dimensiones interconectadas que inciden directamente en los KPIs más importantes de la organización.</p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="dimensions-grid">
+            <!-- Dimensión 1: Gerencia -->
+            <div class="dimension-card">
+                <div class="dimension-icon"><i class="fa-solid fa-briefcase"></i></div>
+                <h3>Gerencia</h3>
+                <p class="dimension-role">Dirección / Superadmin</p>
+                <p class="objective">Visión consolidada, rentabilidad y toma de decisiones estratégicas.</p>
+                
+                <h4>Herramientas</h4>
+                <ul>
+                    <li>Panel ejecutivo con KPIs consolidados</li>
+                    <li>Matriz de rendimiento regional por zona</li>
+                    <li>Seguimiento de rebates y acuerdos</li>
+                    <li>Autorización de bonificaciones e incentivos</li>
+                </ul>
+
+                <div class="dimension-kpis">
+                    <strong>KPIs que impacta</strong>
+                    <p>Facturación vs presupuesto, margen bruto ponderado, cumplimiento de cuotas, rentabilidad por canal, rotación de vendedores, OTIF.</p>
+                </div>
+            </div>
+
+            <!-- Dimensión 2: Supervisión -->
+            <div class="dimension-card">
+                <div class="dimension-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+                <h3>Supervisión</h3>
+                <p class="dimension-role">Mesa de Trabajo / Líderes de Zona</p>
+                <p class="objective">Control operativo diario, corrección temprana de desviaciones y maximización del rendimiento del equipo.</p>
+                
+                <h4>Herramientas</h4>
+                <ul>
+                    <li>Dashboard de venta, cumplimiento y asistencia en tiempo real</li>
+                    <li>Ranking detallado de vendedores</li>
+                    <li>Alertas inteligentes (baja efectividad, metas, ausencias)</li>
+                    <li>Distribución de ventas por marca/vendedor</li>
+                </ul>
+
+                <div class="dimension-kpis">
+                    <strong>KPIs que impacta</strong>
+                    <p>Cumplimiento de cuota del equipo, efectividad de visitas, asistencia, productividad por vendedor, tiempo de reacción.</p>
+                </div>
+            </div>
+
+            <!-- Dimensión 3: Venta -->
+            <div class="dimension-card">
+                <div class="dimension-icon"><i class="fa-solid fa-route"></i></div>
+                <h3>Venta</h3>
+                <p class="dimension-role">Vendedor / Ruta Individual</p>
+                <p class="objective">Ejecución eficiente de la ruta, cumplimiento de metas diarias y maximización de la productividad individual.</p>
+                
+                <h4>Herramientas</h4>
+                <ul>
+                    <li>Dashboard personal con avances del mes</li>
+                    <li>Venta del día vs meta diaria</li>
+                    <li>Toma de pedido rápida</li>
+                    <li>Mapa de ruta y gestión de clientes no visitados</li>
+                </ul>
+
+                <div class="dimension-kpis">
+                    <strong>KPIs que impacta</strong>
+                    <p>Cumplimiento de cuota individual, visitas efectivas, ticket promedio, cobertura de cartera, puntualidad, productividad diaria.</p>
+                </div>
+            </div>
+
+            <!-- Dimensión 4: Clientes -->
+            <div class="dimension-card">
+                <div class="dimension-icon"><i class="fa-solid fa-handshake"></i></div>
+                <h3>Clientes</h3>
+                <p class="dimension-role">Portal / Gestión de Clientes</p>
+                <p class="objective">Mejorar la experiencia del cliente, aumentar la retención y optimizar la cobertura.</p>
+                
+                <h4>Herramientas</h4>
+                <ul>
+                    <li>Visibilidad de clientes no visitados</li>
+                    <li>Historial de pedidos y comportamiento de compra</li>
+                    <li>Gestión de cobertura por zona y vendedor</li>
+                    <li>Identificación de clientes en riesgo o alto potencial</li>
+                </ul>
+
+                <div class="dimension-kpis">
+                    <strong>KPIs que impacta</strong>
+                    <p>Cobertura de cartera, frecuencia de visita, tasa de recompra/retención, penetración de marca, clientes activos vs inactivos.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabla Holística Antes/Después -->
+        <div class="holistic-table-wrapper">
+            <h3>Impacto Holístico en la Organización</h3>
+            <table class="holistic-table">
+                <thead>
+                    <tr>
+                        <th>Nivel</th>
+                        <th>Antes (sin plataforma)</th>
+                        <th>Después (con plataforma)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Organización</td>
+                        <td>Decisiones basadas en reportes atrasados</td>
+                        <td><i class="fa-solid fa-arrow-right"></i> Decisiones basadas en datos en tiempo casi real</td>
+                    </tr>
+                    <tr>
+                        <td>Procesos</td>
+                        <td>Supervisión reactiva y poco estandarizada</td>
+                        <td><i class="fa-solid fa-arrow-right"></i> Procesos medibles, alertas automáticas y foco</td>
+                    </tr>
+                    <tr>
+                        <td>Desempeño</td>
+                        <td>Desigualdad alta entre vendedores</td>
+                        <td><i class="fa-solid fa-arrow-right"></i> Mejora del rendimiento promedio y del peor 20%</td>
+                    </tr>
+                    <tr>
+                        <td>Cultura</td>
+                        <td>Poca transparencia y accountability</td>
+                        <td><i class="fa-solid fa-arrow-right"></i> Alta visibilidad y responsabilidad por resultados</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="text-align: center; margin-top: 2rem; color: #d1d9e2; font-size: 0.95rem; font-style: italic;">
+                La implementación no solo "muestra números": alinea los 4 niveles de la organización hacia los mismos objetivos, acorta los ciclos de corrección y convierte la gestión comercial en un sistema medible, predecible y escalable.
+            </p>
         </div>
     </section>
 
     <!-- CÓMO TRABAJAMOS -->
-    <section class="container" style="background: var(--white); border-radius: 12px; margin-bottom: 3rem; box-shadow: var(--shadow-sm);">
+    <section class="container" style="background: var(--white); border-radius: 12px; margin-top: 3rem; margin-bottom: 3rem; box-shadow: var(--shadow-sm);">
         <div class="section-header">
             <h2>¿Cómo trabajamos?</h2>
             <div class="divider"></div>
@@ -839,16 +858,58 @@
         </div>
     </section>
 
-    <!-- LEAD MAGNET (Descarga de PDF) -->
+    <!-- LEAD MAGNET -->
     <section id="diagnostico" class="container">
         <div class="lead-section">
             <h2>Descargue nuestro Catálogo Completo en PDF</h2>
             <p>Déjenos su nombre y correo electrónico. Le enviaremos el catálogo detallado con todas nuestras soluciones y agendaremos un <strong>diagnóstico empresarial gratuito</strong>.</p>
             
-            <!-- Formulario conectado a FormSubmit.co para captar el email -->
             <form class="lead-form" action="https://formsubmit.co/fvalera.developer@gmail.com" method="POST" onsubmit="trackConversion()">
-                <!-- Configuración de FormSubmit -->
                 <input type="hidden" name="_subject" value="Nuevo Prospecto Interesado en Catálogo PDF">
                 <input type="hidden" name="_captcha" value="false">
-                <!-- Reemplaza esta URL con la de tu página de gracias o un enlace directo a tu PDF -->
-                <input type="hidden" name="_next" value="https
+                <input type="hidden" name="_next" value="https://tu-dominio.vercel.app/gracias.html">
+                
+                <input type="text" name="nombre" placeholder="Su Nombre Completo" required>
+                <input type="email" name="email" placeholder="Su Correo Corporativo" required>
+                <button type="submit" onclick="trackClick('Formulario - Descargar PDF')">Descargar Catálogo y Solicitar Diagnóstico</button>
+            </form>
+            <p style="font-size: 0.8rem; margin-top: 1rem; opacity: 0.7;">Sus datos están seguros. No enviamos spam.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2 style="color: var(--text-light);">¿Listo para transformar su operación?</h2>
+        <p style="margin-bottom: 2rem;">No vendemos tecnología por vender. Resolvemos problemas empresariales.</p>
+        <p><strong>Francisco Valera</strong> - Consultor en Automatización y Procesos</p>
+        <p>Email: <a href="mailto:fvalera.developer@gmail.com">fvalera.developer@gmail.com</a></p>
+        <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.6;">&copy; 2024 Francisco Valera. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Botón WhatsApp -->
+    <a href="https://wa.me/1234567890?text=Hola%20Francisco,%20vengo%20de%20tu%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20solicitar%20el%20diagn%C3%B3stico." class="whatsapp-float" target="_blank" onclick="trackClick('Boton Flotante WhatsApp')">
+        <i class="fa-brands fa-whatsapp" style="font-size: 35px; color: white;"></i>
+    </a>
+
+    <!-- SCRIPT DE DETECCIÓN DE CLICS -->
+    <script>
+        function trackClick(elementName) {
+            console.log(`[CLICK DETECTADO] El usuario hizo clic en: ${elementName}`);
+        }
+
+        function trackConversion() {
+            console.log(`[CONVERSIÓN] El usuario ha enviado sus datos para descargar el PDF.`);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.card, .dimension-card');
+            cards.forEach((card) => {
+                card.addEventListener('click', () => {
+                    const title = card.querySelector('h3')?.innerText || 'Elemento';
+                    trackClick(`Tarjeta: ${title}`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
