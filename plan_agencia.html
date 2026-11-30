@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Económico y Organizacional | Francisco Valera</title>
+    <meta name="description" content="Plan económico y organizacional de la agencia de automatización e inteligencia comercial para distribuidoras.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-bg: #0F2A4A;
+            --secondary-bg: #1A3B5C;
+            --accent-gold: #D4AF37;
+            --accent-gold-hover: #b8952a;
+            --text-light: #F8F9FA;
+            --text-dark: #2C3E50;
+            --text-muted: #6C757D;
+            --bg-light: #F4F7FA;
+            --white: #FFFFFF;
+            --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 20px rgba(0,0,0,0.08);
+            --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
+            --success: #27ae60;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--primary-bg); margin-bottom: 1rem; font-weight: 700; }
+        p { font-weight: 400; color: var(--text-dark); }
+        .hero {
+            position: relative;
+            background-color: var(--primary-bg);
+            color: var(--text-light);
+            padding: 5rem 2rem 6rem 2rem;
+            text-align: center;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.12;
+            z-index: 0;
+        }
+        .hero-content { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; }
+        .hero-badge {
+            display: inline-block;
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--accent-gold);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .hero h1 { color: var(--white); font-size: 2.8rem; line-height: 1.2; margin-bottom: 1.5rem; }
+        .hero h1 span { color: var(--accent-gold); }
+        .hero p { font-size: 1.15rem; color: #d1d9e2; max-width: 700px; margin: 0 auto 2rem auto; font-weight: 300; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        .section-header { text-align: center; margin-bottom: 3rem; }
+        .section-header h2 { font-size: 2.2rem; margin-bottom: 1rem; }
+        .section-header p { color: var(--text-muted); max-width: 750px; margin: 0 auto; font-size: 1.05rem; }
+        .section-header .divider { width: 60px; height: 3px; background-color: var(--accent-gold); margin: 1.5rem auto 0 auto; }
+        .card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e9ecef;
+            margin-bottom: 2.5rem;
+        }
+        .card h3 { font-size: 1.4rem; margin-bottom: 1rem; color: var(--primary-bg); }
+        .q-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.9rem; }
+        .q-table th, .q-table td { padding: 0.9rem 1rem; text-align: left; border-bottom: 1px solid #e9ecef; vertical-align: top; }
+        .q-table th { background: var(--primary-bg); color: var(--white); font-weight: 600; font-size: 0.85rem; }
+        .q-table tr:hover { background: #f8fafc; }
+        .q-table .num { width: 40px; text-align: center; font-weight: 700; color: var(--accent-gold); }
+        .q-table .dim { font-weight: 600; color: var(--primary-bg); font-size: 0.85rem; }
+        .q-table .highlight { background: #fffbe6; font-weight: 600; }
+        .solution-box {
+            background: #f0faf4;
+            border-left: 4px solid var(--success);
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+        .solution-box h4 { color: var(--success); font-size: 1rem; margin-bottom: 0.5rem; }
+        .solution-box ul { margin-left: 1.2rem; font-size: 0.9rem; color: var(--text-dark); }
+        .solution-box li { margin-bottom: 0.4rem; }
+        .step-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid #e9ecef;
+            margin-bottom: 1.5rem;
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+        .step-num {
+            width: 45px;
+            height: 45px;
+            background: var(--accent-gold);
+            color: var(--primary-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .step-card h4 { margin-bottom: 0.4rem; }
+        .step-card p { font-size: 0.95rem; color: var(--text-muted); }
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 2rem;
+            justify-content: center;
+        }
+        .nav-tab {
+            padding: 0.7rem 1.3rem;
+            border-radius: 50px;
+            background: var(--white);
+            color: var(--primary-bg);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 2px solid var(--primary-bg);
+            transition: all 0.3s;
+        }
+        .nav-tab:hover {
+            background: var(--primary-bg);
+            color: var(--white);
+        }
+        .footer {
+            background-color: #081C30;
+            color: #a0b0c0;
+            text-align: center;
+            padding: 3rem 2rem 2rem 2rem;
+        }
+        .footer h2 { color: var(--white); font-size: 1.6rem; }
+        .footer p { color: #a0b0c0; margin-bottom: 0.5rem; }
+        .footer a { color: var(--accent-gold); text-decoration: none; font-weight: 600; }
+        .footer-bottom { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.85rem; }
+        .highlight-box {
+            background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+        .highlight-box h3 { color: var(--accent-gold); font-size: 1.3rem; margin-bottom: 0.5rem; }
+        .highlight-box p { color: #d1d9e2; font-size: 1rem; }
+        .highlight-box .big { font-size: 2.5rem; font-weight: 700; color: var(--accent-gold); margin: 0.5rem 0; }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero { padding: 3rem 1.5rem; }
+            .q-table { font-size: 0.8rem; }
+            .q-table th, .q-table td { padding: 0.6rem 0.7rem; }
+            .step-card { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Plan Económico y Organizacional · Agencia de Automatización</div>
+            <h1>Plan de <span>Agencia de Automatización</span></h1>
+            <p>Modelo inicial de planificación para una microempresa especializada en automatización e inteligencia comercial para distribuidoras, operada por dos personas.</p>
+            <div class="nav-tabs">
+                <a href="#estructura" class="nav-tab">Estructura</a>
+                <a href="#costos" class="nav-tab">Costos</a>
+                <a href="#precios" class="nav-tab">Precios</a>
+                <a href="#paquetes" class="nav-tab">Paquetes</a>
+                <a href="#prospectos" class="nav-tab">Prospectos</a>
+                <a href="#perspectivas" class="nav-tab">Perspectivas</a>
+                <a href="#ejecucion" class="nav-tab">Ejecución</a>
+                <a href="#kpis" class="nav-tab">KPIs</a>
+                <a href="#estrategia" class="nav-tab">Estrategia</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. ESTRUCTURA ORGANIZACIONAL -->
+    <section id="estructura" class="container">
+        <div class="section-header">
+            <h2>1. Estructura Organizacional</h2>
+            <p>Microempresa especializada en automatización e inteligencia comercial para distribuidoras, operada por dos personas: esposa (administración y gestión comercial) y tú (diagnóstico tecnológico, desarrollo e implementación).</p>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <h3><i class="fa-solid fa-users" style="color:var(--accent-gold);margin-right:0.5rem;"></i>Dirección y gestión del negocio</h3>
+            <p>Responsabilidad compartida.</p>
+        </div>
+        <div class="card">
+            <h3><i class="fa-solid fa-user-tie" style="color:var(--accent-gold);margin-right:0.5rem;"></i>Administración y gestión comercial — Tu esposa</h3>
+            <ul style="margin-left:1.5rem;font-size:0.95rem;color:var(--text-dark);">
+                <li>Administración y facturación.</li>
+                <li>Gestión de prospectos y CRM.</li>
+                <li>Seguimiento de correos y WhatsApp.</li>
+                <li>Coordinación de reuniones.</li>
+                <li>Elaboración y seguimiento de propuestas.</li>
+                <li>Control de pagos y proveedores.</li>
+                <li>Atención administrativa al cliente.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3><i class="fa-solid fa-code" style="color:var(--accent-gold);margin-right:0.5rem;"></i>Dirección tecnológica y operaciones — Tú</h3>
+            <ul style="margin-left:1.5rem;font-size:0.95rem;color:var(--text-dark);">
+                <li>Diagnóstico de procesos.</li>
+                <li>Diseño de soluciones.</li>
+                <li>Desarrollo y adaptación del MVP.</li>
+                <li>Automatizaciones e integraciones.</li>
+                <li>Bases de datos, APIs y seguridad.</li>
+                <li>Dashboards, KPIs e IA.</li>
+                <li>Implementación, soporte y mejoras.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3><i class="fa-solid fa-handshake" style="color:var(--accent-gold);margin-right:0.5rem;"></i>Servicios externos bajo demanda</h3>
+            <p style="font-size:0.95rem;">Contabilidad, asesoría legal, diseño especializado, soporte de infraestructura y desarrollo adicional.</p>
+        </div>
+        <div class="card">
+            <h3>Distribución de responsabilidades</h3>
+            <table class="q-table">
+                <thead><tr><th>Actividad</th><th>Tu esposa</th><th>Tú</th></tr></thead>
+                <tbody>
+                    <tr><td>Prospección y CRM</td><td>Responsable</td><td>Apoyo</td></tr>
+                    <tr><td>Contactos y seguimiento</td><td>Responsable</td><td>Apoyo técnico</td></tr>
+                    <tr><td>Reuniones comerciales</td><td>Responsable</td><td>Responsable técnico</td></tr>
+                    <tr><td>Diagnóstico empresarial</td><td>Apoyo</td><td>Responsable</td></tr>
+                    <tr><td>Propuesta económica</td><td>Responsable</td><td>Define alcance</td></tr>
+                    <tr><td>Desarrollo e integración</td><td>—</td><td>Responsable</td></tr>
+                    <tr><td>Facturación y cobros</td><td>Responsable</td><td>—</td></tr>
+                    <tr><td>Soporte y KPIs</td><td>Coordinación</td><td>Responsable técnico</td></tr>
+                    <tr><td>Informe mensual</td><td>Presentación</td><td>Análisis</td></tr>
+                </tbody>
+            </table>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-star"></i> Punto importante</h4>
+                <ul>
+                    <li>Tu esposa no debería limitarse a llevar la contabilidad. Puede convertirse en responsable del proceso comercial, desde que aparece un prospecto hasta que se convierte en cliente y renueva su servicio.</li>
+                    <li>Tú tampoco deberías dedicar todo el tiempo a programar. Debes reservar horas para diagnóstico, reuniones, demostraciones y decisiones técnicas.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. COSTOS -->
+    <section id="costos" class="container">
+        <div class="section-header">
+            <h2>2. Estructura de Costos Mensuales</h2>
+            <p>Operación ligera, utilizando infraestructura actual y contratando servicios externos solo cuando sean necesarios.</p>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <h3>Costos operativos estimados</h3>
+            <table class="q-table">
+                <thead><tr><th>Concepto</th><th>Estimación mensual</th></tr></thead>
+                <tbody>
+                    <tr><td>VPS para n8n y automatizaciones</td><td>S/ 70–120</td></tr>
+                    <tr><td>Vercel y Neon</td><td>S/ 0–150</td></tr>
+                    <tr><td>Dominio y correo empresarial</td><td>S/ 30–70</td></tr>
+                    <tr><td>APIs de IA</td><td>S/ 50–150</td></tr>
+                    <tr><td>WhatsApp y mensajería</td><td>S/ 50–150</td></tr>
+                    <tr><td>Internet y telefonía, proporción laboral</td><td>S/ 100–180</td></tr>
+                    <tr><td>Movilidad y reuniones</td><td>S/ 100–200</td></tr>
+                    <tr><td>Contabilidad externa</td><td>S/ 200–350</td></tr>
+                    <tr><td>Publicidad y prospección</td><td>S/ 100–250</td></tr>
+                    <tr><td>Reserva para imprevistos</td><td>S/ 100–200</td></tr>
+                    <tr class="highlight"><td><strong>Total estimado</strong></td><td><strong>S/ 800–1,770</strong></td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">Los consumos de WhatsApp, IA, hosting y otros servicios pueden aumentar con el número de clientes. Siempre que sea posible, los consumos extraordinarios deben cobrarse al cliente o incluirse expresamente en su tarifa.</p>
+        </div>
+        <div class="card">
+            <h3>Remuneración de los fundadores</h3>
+            <p style="font-size:0.95rem;margin-bottom:1rem;">Hay que separar el costo de operar la empresa del dinero que necesitan recibir sus propietarios.</p>
+            <table class="q-table">
+                <thead><tr><th>Concepto</th><th>Mes 1–3</th></tr></thead>
+                <tbody>
+                    <tr><td>Tu remuneración</td><td>S/ 0–1,000</td></tr>
+                    <tr><td>Remuneración de tu esposa</td><td>S/ 0–500</td></tr>
+                    <tr class="highlight"><td><strong>Total posible</strong></td><td><strong>S/ 0–1,500</strong></td></tr>
+                </tbody>
+            </table>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-star"></i> Objetivo de control</h4>
+                <ul>
+                    <li>No significa que su trabajo no tenga valor. Significa que, durante la validación, pueden decidir reinvertir parte de los ingresos.</li>
+                    <li>Pero deben registrar las horas y el costo real de su trabajo: de lo contrario, podrían creer que un proyecto es rentable cuando en realidad solo están trabajando sin remuneración.</li>
+                    <li>Mantener el gasto operativo sin remuneraciones alrededor de S/ 1,300 mensuales como presupuesto de referencia.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PRECIOS -->
+    <section id="precios" class="container">
+        <div class="section-header">
+            <h2>3. Precio de Cada Etapa del Método</h2>
+            <p>El servicio no debe comenzar vendiendo una aplicación. Debe comenzar identificando qué necesita cambiar en la empresa.</p>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <table class="q-table">
+                <thead><tr><th>Etapa</th><th>Trabajo realizado</th><th>Precio sugerido</th></tr></thead>
+                <tbody>
+                    <tr><td class="dim">1. Prospección</td><td>Identificación, clasificación y contacto con empresas</td><td>Sin costo directo para el prospecto</td></tr>
+                    <tr><td class="dim">2. Reunión exploratoria</td><td>Conversación de 30–45 minutos para identificar problemas</td><td>Gratuita</td></tr>
+                    <tr><td class="dim">3. Diagnóstico empresarial</td><td>Entrevistas, análisis de procesos, herramientas y problemas</td><td>S/ 600–1,200</td></tr>
+                    <tr><td class="dim">4. Plan de transformación</td><td>Informe de prioridades, cambios, KPIs, costos y cronograma</td><td>S/ 400–800</td></tr>
+                    <tr><td class="dim">5. Piloto funcional</td><td>Automatización o mejora de un proceso específico</td><td>S/ 1,800–3,500</td></tr>
+                    <tr><td class="dim">6. Implementación</td><td>Adaptación del MVP, integraciones, capacitación y despliegue</td><td>S/ 3,500–10,000</td></tr>
+                    <tr><td class="dim">7. Seguimiento mensual</td><td>Soporte, monitoreo, KPIs, informes y mejoras acordadas</td><td>S/ 900–2,500/mes</td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">El diagnóstico y el plan de transformación pueden venderse juntos por S/ 900–1,700. Si el cliente contrata la implementación, puedes descontar una parte del diagnóstico, pero no recomiendo regalarlo sistemáticamente.</p>
+        </div>
+        <div class="card">
+            <h3>Qué debe entregar cada etapa</h3>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-magnifying-glass"></i> Diagnóstico</h4>
+                <ul>
+                    <li>Cómo trabaja actualmente la empresa.</li>
+                    <li>Qué procesos presentan dificultades.</li>
+                    <li>Qué información existe y dónde se encuentra.</li>
+                    <li>Qué problemas dependen de tecnología y cuáles de organización.</li>
+                    <li>Qué oportunidades de mejora existen.</li>
+                </ul>
+            </div>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-map"></i> Plan de transformación</h4>
+                <ul>
+                    <li>Procesos que deben cambiarse, potenciarse o reestructurarse.</li>
+                    <li>Solución tecnológica recomendada.</li>
+                    <li>Indicadores iniciales y objetivos.</li>
+                    <li>Responsables de cada actividad.</li>
+                    <li>Presupuesto y calendario.</li>
+                </ul>
+            </div>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-flask"></i> Piloto</h4>
+                <ul>
+                    <li>Una solución funcional para un problema concreto.</li>
+                    <li>Pruebas con usuarios.</li>
+                    <li>Medición de resultados iniciales.</li>
+                    <li>Registro de incidencias y ajustes.</li>
+                </ul>
+            </div>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-rocket"></i> Implementación</h4>
+                <ul>
+                    <li>Adaptación de la plataforma.</li>
+                    <li>Integraciones autorizadas.</li>
+                    <li>Usuarios y permisos.</li>
+                    <li>Capacitación.</li>
+                    <li>Puesta en funcionamiento.</li>
+                </ul>
+            </div>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-rotate"></i> Continuidad</h4>
+                <ul>
+                    <li>Seguimiento de KPIs.</li>
+                    <li>Soporte y mantenimiento.</li>
+                    <li>Informe de Impacto Mensual.</li>
+                    <li>Propuestas de mejora.</li>
+                    <li>Revisión de objetivos.</li>
+                </ul>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">Los precios de implementación deben ajustarse al alcance. Una integración con Oracle, por ejemplo, no debería cotizarse como una simple instalación de una aplicación.</p>
+        </div>
+    </section>
+
+    <!-- 4. PAQUETES -->
+    <section id="paquetes" class="container">
+        <div class="section-header">
+            <h2>4. Paquetes Comerciales Recurrentes</h2>
+            <p>Para facilitar la venta, puedes presentar tres modalidades.</p>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <table class="q-table">
+                <thead><tr><th>Servicio</th><th>Mensualidad</th><th>Implementación desde</th></tr></thead>
+                <tbody>
+                    <tr><td class="dim">Inicio</td><td>S/ 1,200</td><td>S/ 2,500</td></tr>
+                    <tr><td class="dim">Crecimiento</td><td>S/ 2,200</td><td>S/ 4,500</td></tr>
+                    <tr><td class="dim">Empresa</td><td>S/ 4,000</td><td>S/ 8,000</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="card">
+            <h3>Descripción de paquetes</h3>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-seedling"></i> Inicio — S/ 1,200/mes</h4>
+                <p style="font-size:0.9rem;">Automatización de procesos específicos, reportes y seguimiento básico.</p>
+            </div>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-chart-line"></i> Crecimiento — S/ 2,200/mes</h4>
+                <p style="font-size:0.9rem;">Gestión comercial, vendedores, rutas, pedidos, indicadores y automatizaciones integradas.</p>
+            </div>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-building"></i> Empresa — S/ 4,000/mes</h4>
+                <p style="font-size:0.9rem;">Inteligencia comercial, integraciones complejas, analítica avanzada, IA y seguimiento gerencial.</p>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">Estos precios son una propuesta inicial de posicionamiento, no precios de mercado comprobados. Los contratos deben especificar usuarios, soporte, horas de mejora, integraciones, disponibilidad y consumos externos incluidos.</p>
+        </div>
+    </section>
+
+    <!-- 5. PROSPECTOS -->
+    <section id="prospectos" class="container">
+        <div class="section-header">
+            <h2>5. Cómo Aprovechar el Sistema de Prospectos</h2>
+            <p>El sistema de prospectos puede convertirse en el primer proceso automatizado de la propia agencia.</p>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <h3>Antecedentes</h3>
+            <ul style="margin-left:1.5rem;font-size:0.95rem;color:var(--text-dark);">
+                <li>Una ronda reciente identificó 10 prospectos nuevos: 2 de prioridad alta, 5 media y 3 baja.</li>
+                <li>También existen 7 contactos iniciales de la campaña comercial.</li>
+                <li>Se habían identificado empresas como DEHOCA, Dijisa, Grupo Auren, TCA y Súper Plaza.</li>
+                <li>El objetivo de la campaña es conseguir demostraciones del MVP.</li>
+                <li>Se definió un máximo de tres seguimientos por contacto, separados por 3–5 días hábiles.</li>
+            </ul>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">No tenemos todavía cifras verificadas de correos enviados, respuestas, reuniones realizadas ni conversiones. Por tanto, no voy a considerar esos contactos como clientes potenciales que ya han mostrado interés.</p>
+        </div>
+        <div class="card">
+            <h3>Embudo comercial recomendado</h3>
+            <table class="q-table">
+                <thead><tr><th>Etapa</th><th>Meta</th></tr></thead>
+                <tbody>
+                    <tr><td class="dim">1. Identificación</td><td>15–20 empresas nuevas investigadas por semana</td></tr>
+                    <tr><td class="dim">2. Contacto personalizado</td><td>10–15 contactos comerciales por semana</td></tr>
+                    <tr><td class="dim">3. Conversación</td><td>1–3 respuestas comerciales esperadas por semana, como objetivo</td></tr>
+                    <tr><td class="dim">4. Demostración</td><td>2–3 demos semanales como meta una vez que el embudo madure</td></tr>
+                    <tr><td class="dim">5. Propuesta y cierre</td><td>1–2 propuestas comerciales semanales como objetivo posterior</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="card">
+            <h3>Registro obligatorio del sistema</h3>
+            <div class="tag-grid">
+                <span class="tag">Empresa y sector</span>
+                <span class="tag">Contacto y fuente</span>
+                <span class="tag">Teléfono/correo/WhatsApp verificado</span>
+                <span class="tag">Prioridad comercial</span>
+                <span class="tag">Fecha del primer contacto</span>
+                <span class="tag">Seguimientos realizados</span>
+                <span class="tag">Respuestas recibidas</span>
+                <span class="tag">Demo agendada y realizada</span>
+                <span class="tag">Propuesta enviada</span>
+                <span class="tag">Diagnóstico vendido</span>
+                <span class="tag">Piloto contratado</span>
+                <span class="tag">Motivo de pérdida</span>
+            </div>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-star"></i> Mejora importante</h4>
+                <p style="font-size:0.9rem;">No medir el éxito del sistema por la cantidad de prospectos encontrados, sino por el costo y el tiempo necesarios para conseguir una demostración, un diagnóstico pagado y finalmente un cliente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PERSPECTIVAS -->
+    <section id="perspectivas" class="container">
+        <div class="section-header">
+            <h2>6. Perspectivas a Tres Meses</h2>
+            <p>Proyección de tres escenarios. Supongo que mantienen la campaña comercial durante 12 semanas y que, además de los contactos existentes, incorporan prospectos nuevos cada semana.</p>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <h3>Escenarios comerciales</h3>
+            <table class="q-table">
+                <thead><tr><th>Indicador acumulado</th><th>Conservador</th><th>Base</th><th>Optimista</th></tr></thead>
+                <tbody>
+                    <tr><td>Empresas contactadas</td><td>60</td><td>120</td><td>150</td></tr>
+                    <tr><td>Respuestas positivas o conversaciones</td><td>4</td><td>12</td><td>20</td></tr>
+                    <tr><td>Demos realizadas</td><td>2</td><td>6</td><td>10</td></tr>
+                    <tr><td>Diagnósticos pagados</td><td>1</td><td>2</td><td>4</td></tr>
+                    <tr><td>Pilotos contratados</td><td>0–1</td><td>1–2</td><td>3</td></tr>
+                    <tr><td>Clientes recurrentes al final</td><td>0–1</td><td>1–2</td><td>2–3</td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">Un punto importante: una demostración no es una venta y un piloto no es necesariamente un contrato mensual. El escenario base presupone que se logra vender al menos un proyecto de implementación y que se convierte en un servicio recurrente.</p>
+        </div>
+        <div class="card">
+            <h3>Ingresos estimados por escenario</h3>
+            <table class="q-table">
+                <thead><tr><th>Escenario</th><th>Ingresos de proyectos en 3 meses</th><th>MRR al terminar el mes 3</th></tr></thead>
+                <tbody>
+                    <tr><td class="dim">Conservador</td><td>S/ 900–2,500</td><td>S/ 0–1,200</td></tr>
+                    <tr><td class="dim">Base</td><td>S/ 5,000–9,000</td><td>S/ 1,200–3,400</td></tr>
+                    <tr><td class="dim">Optimista</td><td>S/ 12,000–20,000</td><td>S/ 2,400–6,000</td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">MRR significa ingreso mensual recurrente contratado. No es lo mismo que dinero efectivamente cobrado.</p>
+        </div>
+        <div class="highlight-box">
+            <h3>Ejemplo de facturación acumulada en tres meses</h3>
+            <div class="big">S/ 7,000</div>
+            <p>Modelo ilustrativo, no pronóstico garantizado</p>
+            <p style="margin-top:1rem;">Proyectos y diagnósticos + Servicios recurrentes</p>
+            <p style="font-size:0.85rem;color:#b0c4de;margin-top:0.5rem;">El gráfico representa un ejemplo de ingresos facturados por mes: S/ 0, S/ 1,700 y S/ 5,300, respectivamente. Este escenario supone que en el segundo mes se vende un diagnóstico y en el tercero se consigue un piloto o implementación y se activa una primera mensualidad.</p>
+        </div>
+        <div class="card">
+            <h3>Flujo de caja simplificado</h3>
+            <p style="font-size:0.95rem;margin-bottom:1rem;">Tomemos un escenario base de facturación de S/ 7,000 en tres meses:</p>
+            <table class="q-table">
+                <thead><tr><th>Concepto</th><th>Acumulado</th></tr></thead>
+                <tbody>
+                    <tr><td>Facturación</td><td>S/ 7,000</td></tr>
+                    <tr><td>Costos operativos (S/ 1,300 × 3)</td><td>S/ 3,900</td></tr>
+                    <tr class="highlight"><td><strong>Saldo antes de remuneraciones e impuestos</strong></td><td><strong>S/ 3,100</strong></td></tr>
+                </tbody>
+            </table>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">Este saldo no es utilidad neta. Todavía habría que considerar impuestos, comisiones, costos adicionales de proyectos, remuneraciones y obligaciones laborales o tributarias aplicables.</p>
+            <div class="solution-box">
+                <h4><i class="fa-solid fa-star"></i> Conclusión financiera</h4>
+                <p style="font-size:0.9rem;">Un solo cliente recurrente de S/ 1,200 no alcanza para sostener cómodamente a dos personas. El primer objetivo es cubrir los gastos, financiar el trabajo y crear una cartera de clientes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. EJECUCIÓN -->
+    <section id="ejecucion" class="container">
+        <div class="section-header">
+            <h2>7. Plan de Ejecución de los Tres Meses</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="step-card">
+            <div class="step-num">1</div>
+            <div>
+                <h4>Mes 1 — Validación comercial</h4>
+                <p>Organizar el sistema de prospectos. Investigar 60 empresas acumuladas como objetivo inicial. Contactar a las empresas de prioridad alta. Realizar demostraciones del MVP. Conseguir el primer diagnóstico pagado.</p>
+                <p style="font-size:0.85rem;color:var(--accent-gold);margin-top:0.5rem;font-weight:600;">Objetivo: primera venta</p>
+            </div>
+        </div>
+        <div class="step-card">
+            <div class="step-num">2</div>
+            <div>
+                <h4>Mes 2 — Primer proyecto</h4>
+                <p>Ejecutar el diagnóstico. Presentar el plan de transformación. Vender un piloto. Documentar tiempos, problemas y costos. Conseguir una segunda oportunidad comercial.</p>
+                <p style="font-size:0.85rem;color:var(--accent-gold);margin-top:0.5rem;font-weight:600;">Objetivo: validar el método</p>
+            </div>
+        </div>
+        <div class="step-card">
+            <div class="step-num">3</div>
+            <div>
+                <h4>Mes 3 — Repetibilidad</h4>
+                <p>Entregar el primer piloto. Medir indicadores antes y después. Convertir al menos un proyecto en mensualidad. Mejorar el proceso de prospección. Preparar un segundo piloto.</p>
+                <p style="font-size:0.85rem;color:var(--accent-gold);margin-top:0.5rem;font-weight:600;">Objetivo: conseguir ingresos recurrentes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. KPIS -->
+    <section id="kpis" class="container">
+        <div class="section-header">
+            <h2>8. Indicadores Internos de la Agencia</h2>
+            <p>Tu propia empresa debe aplicar el método que vende.</p>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <table class="q-table">
+                <thead><tr><th>KPI</th><th>Qué demuestra</th></tr></thead>
+                <tbody>
+                    <tr><td class="dim">Prospectos nuevos por semana</td><td>Capacidad de captación</td></tr>
+                    <tr><td class="dim">Porcentaje de respuesta</td><td>Calidad de los contactos</td></tr>
+                    <tr><td class="dim">Demos realizadas</td><td>Interés comercial real</td></tr>
+                    <tr><td class="dim">Conversión demo/diagnóstico</td><td>Efectividad comercial</td></tr>
+                    <tr><td class="dim">Conversión piloto/cliente</td><td>Capacidad de cierre</td></tr>
+                    <tr><td class="dim">Costo de adquisición</td><td>Cuánto cuesta conseguir un cliente</td></tr>
+                    <tr><td class="dim">Ingreso recurrente mensual</td><td>Estabilidad comercial</td></tr>
+                    <tr><td class="dim">Horas por implementación</td><td>Eficiencia operativa</td></tr>
+                    <tr><td class="dim">Margen por proyecto</td><td>Rentabilidad</td></tr>
+                    <tr><td class="dim">Retención de clientes</td><td>Valor del servicio continuo</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- 9. ESTRATEGIA -->
+    <section id="estrategia" class="container">
+        <div class="section-header">
+            <h2>9. Recomendación Estratégica</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="card">
+            <h3><i class="fa-solid fa-bullseye" style="color:var(--accent-gold);margin-right:0.5rem;"></i>Oferta comercial concreta</h3>
+            <p style="font-size:1rem;font-weight:600;color:var(--primary-bg);margin-bottom:1rem;">"Mejoramos la gestión comercial de distribuidoras mediante diagnóstico, automatización e inteligencia de negocio."</p>
+            <p style="font-size:0.95rem;">La demostración del MVP debe enseñar cuatro dimensiones:</p>
+            <div class="tag-grid">
+                <span class="tag">Gerencia: rentabilidad, cumplimiento y visión consolidada</span>
+                <span class="tag">Supervisión: desempeño, incidencias y oportunidades de mejora</span>
+                <span class="tag">Ventas: rutas, clientes, pedidos y objetivos</span>
+                <span class="tag">Clientes: cobertura, frecuencia y retención</span>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-top:1rem;">Después del diagnóstico, se determina qué módulos necesita cada empresa. No se debe vender una plataforma completa cuando el problema principal podría resolverse con una automatización más pequeña.</p>
+        </div>
+        <div class="card">
+            <h3><i class="fa-solid fa-gavel" style="color:var(--accent-gold);margin-right:0.5rem;"></i>Decisiones económicas que tomaría ahora</h3>
+            <div class="solution-box">
+                <ul>
+                    <li>Mantener el equipo en dos personas durante los primeros tres meses.</li>
+                    <li>Fijar un presupuesto operativo inicial de S/ 1,300 mensuales.</li>
+                    <li>Cobrar por el diagnóstico y evitar proyectos gratuitos extensos.</li>
+                    <li>Solicitar un adelanto del 50% en implementaciones.</li>
+                    <li>Cobrar mensualidades por adelantado.</li>
+                    <li>No asumir costos de APIs, mensajería o infraestructura de clientes sin incluirlos en el contrato.</li>
+                    <li>Reinvertir los primeros ingresos en prospección, infraestructura y documentación.</li>
+                    <li>No contratar personal hasta tener ingresos recurrentes suficientes.</li>
+                </ul>
+            </div>
+            <div class="highlight-box">
+                <h3>Objetivo de referencia para el día 90</h3>
+                <div class="big">2 + 1 + 1-2</div>
+                <p>Dos diagnósticos pagados, al menos un piloto contratado y uno o dos clientes con mensualidad activa.</p>
+                <p style="font-size:0.85rem;color:#b0c4de;margin-top:0.5rem;">No es una garantía, sino una meta comercial razonable para medir si el modelo está encontrando aceptación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h2>Francisco Valera</h2>
+        <p>Automatización · Inteligencia Artificial · Productividad</p>
+        <p>Transformamos procesos que consumen tiempo y dinero en operaciones eficientes.</p>
+        <div class="footer-bottom">
+            <p>© 2026 Francisco Valera. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
