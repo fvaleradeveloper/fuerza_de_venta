@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automatización y Soluciones Empresariales | Francisco Valera</title>
+    <meta name="description" content="Transformamos procesos que consumen tiempo y dinero en operaciones eficientes. Automatización, IA, prospección y control de ventas.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Iconos FontAwesome (para detalles visuales) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Variables de Diseño - Paleta Profesional */
+        :root {
+            --primary-bg: #0F2A4A;       /* Azul Cobalto Profundo */
+            --secondary-bg: #1A3B5C;     /* Azul más claro para contraste */
+            --accent-gold: #D4AF37;      /* Dorado/Arena - Alta calidad */
+            --accent-gold-hover: #b8952a;
+            --text-light: #F8F9FA;
+            --text-dark: #2C3E50;
+            --text-muted: #6C757D;
+            --bg-light: #F4F7FA;
+            --white: #FFFFFF;
+            --whatsapp-green: #25D366;
+            --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 20px rgba(0,0,0,0.08);
+            --shadow-lg: 0 20px 40px rgba(0,0,0,0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif; /* Toque elegante y profesional */
+            color: var(--primary-bg);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        p {
+            font-weight: 400;
+            color: var(--text-dark);
+        }
+
+        /* Header & Hero */
+        .hero {
+            position: relative;
+            background-color: var(--primary-bg);
+            color: var(--text-light);
+            padding: 6rem 2rem 8rem 2rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Fondo con imagen sutil */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--accent-gold);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3.2rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 span {
+            color: var(--accent-gold);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #d1d9e2;
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+            font-weight: 300;
+        }
+
+        /* Botones */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            font-family: 'Inter', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-gold);
+            color: var(--primary-bg);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--white);
+            border: 1px solid var(--white);
+            margin-left: 1rem;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--white);
+            color: var(--primary-bg);
+        }
+
+        /* Secciones */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        .section-header .divider {
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-gold);
+            margin: 1.5rem auto 0 auto;
+        }
+
+        /* Grid de Soluciones */
+        .grid-solutions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e9ecef;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--accent-gold);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            gap: 1rem;
+        }
+
+        .card-icon {
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+            background: var(--primary-bg);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0;
+            line-height: 1.3;
+        }
+
+        .card .problem {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            padding-left: 1rem;
+            border-left: 3px solid #e74c3c;
+        }
+
+        .card .solution-list {
+            list-style: none;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            flex-grow: 1;
+        }
+
+        .card .solution-list li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .card .solution-list li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent-gold);
+            font-weight: bold;
+        }
+
+        .card .result {
+            font-size: 0.9rem;
+            background: #f0f7ff;
+            color: var(--primary-bg);
+            padding: 0.8rem;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--accent-gold);
+        }
+
+        .card .ideal-for {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            font-style: italic;
+            border-top: 1px solid #eee;
+            padding-top: 1rem;
+        }
+
+        /* Cómo Trabajamos (Timeline) */
+        .steps-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 2rem;
+            position: relative;
+        }
+
+        /* Línea conectora en desktop */
+        @media (min-width: 768px) {
+            .steps-container::before {
+                content: '';
+                position: absolute;
+                top: 25px;
+                left: 10%;
+                width: 80%;
+                height: 2px;
+                background: #e0e0e0;
+                z-index: 0;
+            }
+        }
+
+        .step {
+            flex: 1;
+            min-width: 180px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--white);
+            color: var(--primary-bg);
+            border: 2px solid var(--accent-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin: 0 auto 1rem auto;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+
+        .step:hover .step-number {
+            background: var(--accent-gold);
+            color: var(--white);
+            transform: scale(1.1);
+        }
+
+        .step h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .step p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Sección Por qué elegirnos */
+        .why-us {
+            background-color: var(--white);
+            padding: 5rem 2rem;
+        }
+
+        .why-us-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .why-us-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .why-us-item i {
+            color: var(--accent-gold);
+            font-size: 1.5rem;
+            margin-top: 0.2rem;
+        }
+
+        .why-us-item p {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        /* Sección de Servicios Complementarios */
+        .services-extra {
+            background-color: var(--primary-bg);
+            color: var(--white);
+            padding: 5rem 2rem;
+        }
+
+        .services-extra .section-header h2 {
+            color: var(--white);
+        }
+        
+        .services-extra .section-header p {
+            color: #b0c4de;
+        }
+
+        .services-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .service-tag {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            cursor: default;
+        }
+
+        .service-tag:hover {
+            background: var(--accent-gold);
+            color: var(--primary-bg);
+            border-color: var(--accent-gold);
+            transform: translateY(-2px);
+        }
+
+        /* Formulario de Captación (Lead Magnet) */
+        .lead-section {
+            background: linear-gradient(135deg, #0F2A4A 0%, #1A3B5C 100%);
+            color: var(--text-light);
+            border-radius: 12px;
+            padding: 4rem 3rem;
+            text-align: center;
+            margin-top: 4rem;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .lead-section::after {
+            content: '';
+            position: absolute;
+            top: -50px; right: -50px;
+            width: 200px; height: 200px;
+            background: var(--accent-gold);
+            opacity: 0.1;
+            border-radius: 50%;
+        }
+
+        .lead-section h2 {
+            color: var(--white);
+            font-size: 2.2rem;
+        }
+
+        .lead-section p {
+            color: #d1d9e2;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .lead-form {
+            display: flex;
+            flex-direction: column;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .lead-form input {
+            padding: 1.2rem;
+            border-radius: 4px;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(255,255,255,0.1);
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: border 0.3s;
+        }
+
+        .lead-form input::placeholder {
+            color: rgba(255,255,255,0.6);
+        }
+
+        .lead-form input:focus {
+            outline: none;
+            border-color: var(--accent-gold);
+            background: rgba(255,255,255,0.15);
+        }
+
+        .lead-form button {
+            padding: 1.2rem;
+            border-radius: 4px;
+            border: none;
+            background-color: var(--accent-gold);
+            color: var(--primary-bg);
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-family: 'Inter', sans-serif;
+            margin-top: 0.5rem;
+        }
+
+        .lead-form button:hover {
+            background-color: var(--accent-gold-hover);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #081C30;
+            color: #a0b0c0;
+            text-align: center;
+            padding: 4rem 2rem 2rem 2rem;
+        }
+
+        .footer h2 {
+            color: var(--white);
+            font-size: 1.8rem;
+        }
+
+        .footer p {
+            color: #a0b0c0;
+            margin-bottom: 1rem;
+        }
+
+        .footer a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .footer a:hover {
+            color: var(--white);
+        }
+
+        .footer-bottom {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.85rem;
+        }
+
+        /* Botón Flotante WhatsApp */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--whatsapp-green);
+            color: #FFF;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero { padding: 4rem 1.5rem; }
+            .btn-secondary { margin-left: 0; margin-top: 1rem; display: block; }
+            .steps-container { flex-direction: column; align-items: center; }
+            .lead-section { padding: 3rem 1.5rem; }
+            .lead-section h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Automatización · Inteligencia Artificial · Productividad</div>
+            <h1>Transformamos procesos que consumen tiempo y dinero en <span>operaciones eficientes</span>.</h1>
+            <p>Ayudamos a las empresas a conseguir más clientes, recuperar oportunidades de venta, reducir tareas administrativas y tomar mejores decisiones utilizando las herramientas que ya tienen.</p>
+            <div>
+                <a href="#soluciones" class="btn btn-primary" onclick="trackClick('Hero - Ver Soluciones')">Ver Soluciones</a>
+                <a href="#diagnostico" class="btn btn-secondary" onclick="trackClick('Hero - Solicitar Diagnóstico')">Solicitar Diagnóstico</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SOLUCIONES SECTION -->
+    <section id="soluciones" class="container">
+        <div class="section-header">
+            <h2>Nuestro Catálogo de Soluciones</h2>
+            <p>Diseñamos soluciones adaptadas a sus procesos, evitando desarrollos innecesarios y aprovechando los sistemas que su empresa ya utiliza.</p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="grid-solutions">
+            
+            <!-- Solución 1 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3>Prospección y captación de clientes</h3>
+                </div>
+                <p class="problem">El problema: Sus vendedores pierden horas buscando clientes, revisando directorios y tratando de encontrar teléfonos de negocios. Mientras tanto, otros clientes potenciales quedan sin contactar.</p>
+                <ul class="solution-list">
+                    <li>Identificación de negocios que podrían comprar sus productos o servicios.</li>
+                    <li>Búsqueda y verificación de datos de contacto disponibles públicamente.</li>
+                    <li>Clasificación de clientes por rubro, zona y potencial.</li>
+                    <li>Base organizada de prospectos para el equipo comercial.</li>
+                </ul>
+                <div class="result">✓ Resultado: Más oportunidades comerciales y menos tiempo buscando a quién vender.</div>
+                <p class="ideal-for">Ideal para: distribuidoras, mayoristas, proveedores, fabricantes y empresas B2B.</p>
+            </div>
+
+            <!-- Solución 2 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <h3>Atención comercial y seguimiento</h3>
+                </div>
+                <p class="problem">El problema: Los mensajes se acumulan, los vendedores olvidan responder, las cotizaciones quedan pendientes y los clientes terminan comprando a la competencia.</p>
+                <ul class="solution-list">
+                    <li>Atención inicial automatizada.</li>
+                    <li>Identificación de lo que necesita cada cliente.</li>
+                    <li>Envío de catálogos y cotizaciones.</li>
+                    <li>Registro de consultas y oportunidades.</li>
+                    <li>Alertas para vendedores cuando requieren intervenir.</li>
+                </ul>
+                <div class="result">✓ Resultado: Menos oportunidades perdidas y mayor velocidad de atención.</div>
+                <p class="ideal-for">Ideal para: comercios, distribuidores, inmobiliarias, talleres y empresas de servicios.</p>
+            </div>
+
+            <!-- Solución 3 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Control de Fuerza de Ventas</h3>
+                </div>
+                <p class="problem">El problema: La gerencia no tiene información oportuna sobre visitas, clientes atendidos, pedidos, rutas y productividad. Muchas decisiones se toman basándose en comentarios y no en datos.</p>
+                <ul class="solution-list">
+                    <li>Registro digital de visitas y pedidos.</li>
+                    <li>Seguimiento de actividades comerciales.</li>
+                    <li>Identificación de clientes no visitados.</li>
+                    <li>Alertas sobre vendedores y zonas con bajo rendimiento.</li>
+                </ul>
+                <div class="result">✓ Resultado: Mayor control comercial, mejor organización del equipo y visibilidad de lo que ocurre en el campo.</div>
+                <p class="ideal-for">Ideal para: distribuidoras con vendedores de campo, preventistas y supervisores.</p>
+            </div>
+
+            <!-- Solución 4 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>Reportes Gerenciales e IA</h3>
+                </div>
+                <p class="problem">El problema: La información está dispersa en Excel, sistemas administrativos y bases de datos. Los responsables pierden tiempo preparando informes y tienen dificultades para detectar problemas a tiempo.</p>
+                <ul class="solution-list">
+                    <li>Consolidación de información empresarial.</li>
+                    <li>Reportes automáticos de ventas y rentabilidad.</li>
+                    <li>Comparación de resultados por vendedor, cliente y producto.</li>
+                    <li>Análisis asistido por IA con recomendaciones basadas en datos.</li>
+                </ul>
+                <div class="result">✓ Resultado: Decisiones más rápidas, información organizada y problemas detectados oportunamente.</div>
+                <p class="ideal-for">Ideal para: gerencias, administradores, empresas comerciales y distribuidoras.</p>
+            </div>
+
+            <!-- Solución 5 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-solid fa-file-invoice"></i></div>
+                    <h3>Automatización Administrativa</h3>
+                </div>
+                <p class="problem">El problema: El personal copia información entre archivos, organiza documentos manualmente, registra datos repetidos y prepara reportes que consumen horas de trabajo.</p>
+                <ul class="solution-list">
+                    <li>Lectura y extracción de datos de documentos.</li>
+                    <li>Organización automática de archivos y comprobantes.</li>
+                    <li>Registro de información en sistemas existentes.</li>
+                    <li>Generación de reportes y notificaciones.</li>
+                </ul>
+                <div class="result">✓ Resultado: Menos trabajo manual, menos errores y más tiempo para actividades productivas.</div>
+                <p class="ideal-for">Ideal para: administración, contabilidad, logística y operaciones.</p>
+            </div>
+
+            <!-- Solución 6 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
+                    <h3>Recuperación y Fidelización</h3>
+                </div>
+                <p class="problem">El problema: Las empresas concentran sus esfuerzos en conseguir clientes nuevos, mientras olvidan a quienes ya compraron. No detectan oportunamente clientes que dejaron de comprar.</p>
+                <ul class="solution-list">
+                    <li>Identificación de clientes inactivos.</li>
+                    <li>Segmentación según frecuencia y valor de compra.</li>
+                    <li>Alertas de clientes que reducen sus pedidos.</li>
+                    <li>Campañas de reactivación personalizadas.</li>
+                </ul>
+                <div class="result">✓ Resultado: Más oportunidades de recompra y mejor aprovechamiento de su cartera actual.</div>
+                <p class="ideal-for">Ideal para: distribuidores, comercios, mayoristas y negocios con clientes recurrentes.</p>
+            </div>
+
+            <!-- Solución 7 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+                    <h3>Gestión y Procesamiento de Pedidos</h3>
+                </div>
+                <p class="problem">El problema: Los pedidos llegan por WhatsApp, llamadas, correos y vendedores. Se transcriben manualmente, se duplican o se retrasan. Esto genera errores y clientes insatisfechos.</p>
+                <ul class="solution-list">
+                    <li>Recepción centralizada de pedidos.</li>
+                    <li>Captura de productos, cantidades y clientes.</li>
+                    <li>Validación de información.</li>
+                    <li>Derivación al área responsable.</li>
+                </ul>
+                <div class="result">✓ Resultado: Menos errores, mejor seguimiento y mayor eficiencia en el procesamiento de pedidos.</div>
+                <p class="ideal-for">Ideal para: distribuidoras, mayoristas, empresas de abastecimiento y comercios.</p>
+            </div>
+
+            <!-- Solución 8 -->
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <h3>Control de Procesos y Alertas</h3>
+                </div>
+                <p class="problem">El problema: Las actividades importantes dependen de recordatorios personales. Se olvidan vencimientos, seguimientos, entregas, aprobaciones y tareas pendientes.</p>
+                <ul class="solution-list">
+                    <li>Asignación automática de tareas.</li>
+                    <li>Alertas por fechas y vencimientos.</li>
+                    <li>Notificaciones a responsables.</li>
+                    <li>Escalamiento de tareas atrasadas.</li>
+                </ul>
+                <div class="result">✓ Resultado: Mayor cumplimiento, menos olvidos y mejor coordinación entre áreas.</div>
+                <p class="ideal-for">Ideal para: empresas con equipos administrativos, comerciales y operativos.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS -->
+    <section class="container" style="background: var(--white); border-radius: 12px; margin-bottom: 3rem; box-shadow: var(--shadow-sm);">
+        <div class="section-header">
+            <h2>¿Cómo trabajamos?</h2>
+            <div class="divider"></div>
+        </div>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h4>Diagnóstico</h4>
+                <p>Identificamos qué tareas consumen tiempo, dinero y oportunidades.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h4>Diseño</h4>
+                <p>Proponemos cómo resolver el problema utilizando las aplicaciones y sistemas que ya tiene la empresa.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h4>Implementación</h4>
+                <p>Conectamos las herramientas, configuramos los procesos y realizamos pruebas.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h4>Puesta en Marcha</h4>
+                <p>Capacitamos al personal y acompañamos la adopción.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">5</div>
+                <h4>Mejora Continua</h4>
+                <p>Supervisamos el funcionamiento, corregimos incidencias y optimizamos los procesos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="why-us">
+        <div class="container" style="padding-top: 0;">
+            <div class="section-header">
+                <h2>¿Por qué trabajar con nosotros?</h2>
+                <p>Nuestro principio: no vendemos tecnología por vender. Resolvemos problemas empresariales utilizando tecnología.</p>
+                <div class="divider"></div>
+            </div>
+            <div class="why-us-grid">
+                <div class="why-us-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <p>No necesita reemplazar todos sus sistemas actuales.</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <p>Aprovechamos las herramientas que su empresa ya utiliza.</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <p>Diseñamos soluciones adaptadas a sus procesos.</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <p>Evitamos desarrollos innecesarios.</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <p>Buscamos resultados medibles.</p>
+                </div>
+                <div class="why-us-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <p>Ofrecemos acompañamiento y mantenimiento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS COMPLEMENTARIOS -->
+    <section class="services-extra">
+        <div class="section-header">
+            <h2>Servicios Complementarios y Personalización</h2>
+            <p>También podemos desarrollar soluciones específicas cuando los procesos de su empresa lo requieran:</p>
+        </div>
+        <div class="services-tags">
+            <span class="service-tag">Integración con ERP</span>
+            <span class="service-tag">Bases de datos Oracle y PostgreSQL</span>
+            <span class="service-tag">Conexión entre aplicaciones</span>
+            <span class="service-tag">Automatización de correos</span>
+            <span class="service-tag">Gestión de inventarios</span>
+            <span class="service-tag">Control de entregas</span>
+            <span class="service-tag">Digitalización de formularios</span>
+            <span class="service-tag">Aplicaciones web internas</span>
+        </div>
+    </section>
+
+    <!-- LEAD MAGNET (Descarga de PDF) -->
+    <section id="diagnostico" class="container">
+        <div class="lead-section">
+            <h2>Descargue nuestro Catálogo Completo en PDF</h2>
+            <p>Déjenos su nombre y correo electrónico. Le enviaremos el catálogo detallado con todas nuestras soluciones y agendaremos un <strong>diagnóstico empresarial gratuito</strong>.</p>
+            
+            <!-- Formulario conectado a FormSubmit.co para captar el email -->
+            <form class="lead-form" action="https://formsubmit.co/fvalera.developer@gmail.com" method="POST" onsubmit="trackConversion()">
+                <!-- Configuración de FormSubmit -->
+                <input type="hidden" name="_subject" value="Nuevo Prospecto Interesado en Catálogo PDF">
+                <input type="hidden" name="_captcha" value="false">
+                <!-- Reemplaza esta URL con la de tu página de gracias o un enlace directo a tu PDF -->
+                <input type="hidden" name="_next" value="https
